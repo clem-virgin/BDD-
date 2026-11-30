@@ -1,8 +1,11 @@
 
-Feature: Sample Test
+Feature: Collections Management
 
-    Scenario: Check site is available
-        Given I am on the home page
-        When I click on doc link
-        Then I should see cypress doc
+    Scenario: User clicks collection management menu
+        Given I am logged into proxima
+        When I click on collections management
+        Then I should see the collections management page
+
+        
+  //     Then  I should see an ID info when i search for it
             

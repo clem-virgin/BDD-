@@ -23,10 +23,14 @@ async function setupNodeEvents(on, config) {
 
 module.exports = defineConfig({
     e2e: {
-        baseUrl: 'https://example.cypress.io',
+       // baseUrl: 'https://example.cypress.io',
+       baseUrl: "https://admin.proxima.ng/",
         experimentalWebKitSupport: true,
-        specPattern: '**/*.feature',
+        specPattern:[
+           '**/*.feature',
+           'cypress/e2e/**/*.cy.js',
+        ],
         setupNodeEvents,
-    }
+    },
 });
     
